@@ -1,0 +1,68 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Prueba SoundCloud - CloudBeat</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px 18px;
+      background: #111827;
+      color: #f9fafb;
+      font: 16px/1.5 -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    main { max-width: 620px; margin: 0 auto; }
+    h1 { font-size: 1.45rem; }
+    .muted { color: #cbd5e1; }
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: 0;
+      display: block;
+      margin: 22px 0;
+      border-radius: 12px;
+      background: #1f2937;
+    }
+    section {
+      padding: 16px 18px;
+      border: 1px solid #374151;
+      border-radius: 12px;
+      background: #1f2937;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Prueba de reproducción SoundCloud</h1>
+    <p class="muted">
+      Canción: <strong>La Gaviota</strong> · Silvio Rodríguez
+    </p>
+
+    <iframe
+      title="La Gaviota - Silvio Rodríguez"
+      scrolling="no"
+      frameborder="no"
+      allow="autoplay; encrypted-media"
+      src="https://w.soundcloud.com/player/?visual=true&amp;url=https%3A%2F%2Fapi.soundcloud.com%2Ftracks%2F331636259&amp;show_artwork=true">
+    </iframe>
+
+    <section>
+      <strong>Prueba en el iPhone</strong>
+      <ol>
+        <li>Pulsa Play y espera a que suene la canción.</li>
+        <li>Bloquea el iPhone durante 30 segundos.</li>
+        <li>Comprueba si la música continúa.</li>
+        <li>Si se detiene, prueba Play desde la pantalla bloqueada.</li>
+      </ol>
+      <p class="muted">
+        Página experimental independiente. No modifica CloudBeat.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
